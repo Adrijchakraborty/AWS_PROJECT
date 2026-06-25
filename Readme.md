@@ -125,7 +125,7 @@ Structured Meeting Analysis
 ## 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Adrijchakraborty/AWS_PROJECT
 
 cd AWS_PROJECT
 ```
